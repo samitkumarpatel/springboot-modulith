@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: springboot-modulith
+  modulith:
+    events:
+      jdbc:
+        schema-initialization:
+          enabled: true
