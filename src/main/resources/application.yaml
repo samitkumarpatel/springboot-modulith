@@ -3,6 +3,9 @@ spring:
     name: springboot-modulith
   modulith:
     events:
-      jdbc:
-        schema-initialization:
+      mongodb:
+        transaction-management:
           enabled: true
+  mongodb:
+    representation:
+      uuid: standard
